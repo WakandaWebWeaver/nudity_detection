@@ -3,3 +3,4 @@
 *.jpg
 /__pycache__
 *.model_filename
+config/.config
